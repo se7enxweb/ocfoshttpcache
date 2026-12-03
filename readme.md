@@ -79,3 +79,5 @@ Sono disponibili operatori di template per inserire tag custom
 {fos_httpcache_tag('mytag')}
 {fos_httpcache_tag(['tag-one', 'tag-two'])} 
 ```
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.

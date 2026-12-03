@@ -1,7 +1,7 @@
 {
     "name": "opencontent/ocfoshttpcache-ls",
-    "description": "OpenContent FosHttpCache for eZPublish Legacy",
-    "type": "ezpublish-legacy-extension",
+    "description": "OpenContent FosHttpCache for eZPublish Legacy Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "authors": [        
         {
             "name": "OpenContent",
@@ -17,6 +17,7 @@
         "psr/log": "*"
     },
     "extra": {
+        "exponential": { "status": "community" },
         "ezpublish-legacy-extension-name": "ocfoshttpcache"
     }
 }
